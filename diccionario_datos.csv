@@ -1,0 +1,97 @@
+﻿tabla,columna,tipo_pandas_generado,descripcion_tabla,porcentaje_na
+paises_origen,id_pais_origen,int64,Catálogo de países de origen de los viajeros.,0.0
+paises_origen,pais,object,Catálogo de países de origen de los viajeros.,0.0
+paises_origen,region,object,Catálogo de países de origen de los viajeros.,0.0
+paises_origen,continente,object,Catálogo de países de origen de los viajeros.,0.0
+paises_origen,idioma_principal,object,Catálogo de países de origen de los viajeros.,0.0
+paises_origen,fuerza_cliche,object,Catálogo de países de origen de los viajeros.,0.0
+paises_origen,producto_tipico_1,object,Catálogo de países de origen de los viajeros.,0.0
+paises_origen,producto_tipico_2,object,Catálogo de países de origen de los viajeros.,0.0
+paises_origen,peso_muestra_personas,float64,Catálogo de países de origen de los viajeros.,0.0
+paises_origen,prob_turismo_interno_base,float64,Catálogo de países de origen de los viajeros.,0.0
+paises_origen,probabilidad_item_cliche,float64,Catálogo de países de origen de los viajeros.,0.0
+personas,id_persona,int64,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",0.0
+personas,nombre,object,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",0.0
+personas,apellido,object,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",0.0
+personas,edad,int64,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",0.0
+personas,id_pais_origen,int64,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",0.0
+personas,pais_origen_texto,object,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",0.0
+personas,presupuesto_verano_eur,float64,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",3.46
+personas,nivel_planificacion,float64,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",2.54
+personas,tolerancia_calor,float64,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",1.64
+personas,viaja_en_grupo,object,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",0.0
+personas,estilo_viajero,object,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",0.0
+personas,perfil_frecuencia,object,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",0.0
+personas,probabilidad_item_cliche_personal,float64,"Viajeros. Incluye país de origen, perfil y variables de comportamiento.",0.0
+destinos,id_destino,int64,Catálogo de destinos turísticos y puertos de crucero.,0.0
+destinos,destino,object,Catálogo de destinos turísticos y puertos de crucero.,0.0
+destinos,pais_destino,object,Catálogo de destinos turísticos y puertos de crucero.,0.0
+destinos,tipo_destino,object,Catálogo de destinos turísticos y puertos de crucero.,0.0
+destinos,temperatura_media_julio,int64,Catálogo de destinos turísticos y puertos de crucero.,0.0
+destinos,precio_medio_dia_eur,int64,Catálogo de destinos turísticos y puertos de crucero.,0.0
+destinos,nivel_masificacion,int64,Catálogo de destinos turísticos y puertos de crucero.,0.0
+destinos,ambiente,object,Catálogo de destinos turísticos y puertos de crucero.,0.0
+destinos,origenes_con_boost,object,Catálogo de destinos turísticos y puertos de crucero.,0.0
+destinos,requiere_barco_o_avion,object,Catálogo de destinos turísticos y puertos de crucero.,0.0
+viajes,id_viaje,int64,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+viajes,id_persona,int64,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+viajes,id_destino,int64,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+viajes,fecha_inicio,object,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+viajes,fecha_fin,object,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+viajes,noches,int64,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+viajes,tipo_viaje,object,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+viajes,es_turismo_nacional,object,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+viajes,es_crucero,object,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+viajes,medio_transporte,object,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+viajes,tipo_alojamiento,object,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+viajes,gasto_estimado_eur,float64,Hechos de viaje. Una persona puede tener varios viajes.,1.72
+viajes,distancia_km_aprox,int64,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+viajes,reservado_con_antelacion_dias,float64,Hechos de viaje. Una persona puede tener varios viajes.,2.14
+viajes,comentario_viaje,object,Hechos de viaje. Una persona puede tener varios viajes.,0.0
+maletas,id_maleta,int64,Maletas asociadas a viajes. Un viaje puede tener una o más maletas.,0.0
+maletas,id_viaje,int64,Maletas asociadas a viajes. Un viaje puede tener una o más maletas.,0.0
+maletas,tipo_maleta,object,Maletas asociadas a viajes. Un viaje puede tener una o más maletas.,0.0
+maletas,peso_kg,object,Maletas asociadas a viajes. Un viaje puede tener una o más maletas.,1.83
+maletas,facturada,object,Maletas asociadas a viajes. Un viaje puede tener una o más maletas.,0.0
+maletas,nivel_caos,int64,Maletas asociadas a viajes. Un viaje puede tener una o más maletas.,0.0
+maletas,espacio_libre_litros,float64,Maletas asociadas a viajes. Un viaje puede tener una o más maletas.,2.63
+maletas,contiene_comida_riesgosa,object,Maletas asociadas a viajes. Un viaje puede tener una o más maletas.,0.0
+maletas,pegatina_destino_anterior,object,Maletas asociadas a viajes. Un viaje puede tener una o más maletas.,0.0
+items_maleta,id_item,int64,Catálogo de objetos posibles.,0.0
+items_maleta,nombre_item,object,Catálogo de objetos posibles.,0.0
+items_maleta,categoria,object,Catálogo de objetos posibles.,0.0
+items_maleta,peso_estimado_kg,float64,Catálogo de objetos posibles.,0.0
+items_maleta,utilidad_real_1_10,int64,Catálogo de objetos posibles.,0.0
+items_maleta,permitido_en_cabina,object,Catálogo de objetos posibles.,0.0
+items_maleta,paises_cliche_asociados,object,Catálogo de objetos posibles.,0.0
+items_maleta,es_tipico_pais,object,Catálogo de objetos posibles.,0.0
+items_maleta,especial_calor,object,Catálogo de objetos posibles.,0.0
+items_maleta,especial_playa,object,Catálogo de objetos posibles.,0.0
+items_maleta,especial_crucero,object,Catálogo de objetos posibles.,0.0
+items_maleta,es_comida,object,Catálogo de objetos posibles.,0.0
+maleta_items,id_maleta_item,int64,Tabla puente n a n entre maletas e items.,0.0
+maleta_items,id_maleta,int64,Tabla puente n a n entre maletas e items.,0.0
+maleta_items,id_item,int64,Tabla puente n a n entre maletas e items.,0.0
+maleta_items,cantidad,int64,Tabla puente n a n entre maletas e items.,0.0
+maleta_items,se_uso,object,Tabla puente n a n entre maletas e items.,0.0
+maleta_items,se_olvido_en_destino,object,Tabla puente n a n entre maletas e items.,0.0
+maleta_items,fue_prestado,object,Tabla puente n a n entre maletas e items.,0.0
+actividades_viaje,id_actividad_viaje,int64,Actividades realizadas durante los viajes.,0.0
+actividades_viaje,id_viaje,int64,Actividades realizadas durante los viajes.,0.0
+actividades_viaje,actividad,object,Actividades realizadas durante los viajes.,0.0
+actividades_viaje,categoria_actividad,object,Actividades realizadas durante los viajes.,0.0
+actividades_viaje,coste_actividad_eur,float64,Actividades realizadas durante los viajes.,2.56
+actividades_viaje,duracion_horas,float64,Actividades realizadas durante los viajes.,1.51
+actividades_viaje,satisfaccion_1_10,float64,Actividades realizadas durante los viajes.,1.69
+actividades_viaje,resaca_al_dia_siguiente,object,Actividades realizadas durante los viajes.,0.0
+actividades_viaje,necesita_reserva,object,Actividades realizadas durante los viajes.,0.0
+actividades_viaje,fue_improvisada,object,Actividades realizadas durante los viajes.,0.0
+escalas_crucero,id_escala,int64,Escalas asociadas únicamente a viajes de tipo crucero.,0.0
+escalas_crucero,id_viaje,int64,Escalas asociadas únicamente a viajes de tipo crucero.,0.0
+escalas_crucero,orden_escala,int64,Escalas asociadas únicamente a viajes de tipo crucero.,0.0
+escalas_crucero,ciudad_escala,object,Escalas asociadas únicamente a viajes de tipo crucero.,0.0
+escalas_crucero,pais_escala,object,Escalas asociadas únicamente a viajes de tipo crucero.,0.0
+escalas_crucero,horas_en_puerto,float64,Escalas asociadas únicamente a viajes de tipo crucero.,0.83
+escalas_crucero,excursion_contratada,object,Escalas asociadas únicamente a viajes de tipo crucero.,0.0
+escalas_crucero,gasto_en_escala_eur,float64,Escalas asociadas únicamente a viajes de tipo crucero.,1.8
+escalas_crucero,volvio_tarde_al_barco,object,Escalas asociadas únicamente a viajes de tipo crucero.,0.0

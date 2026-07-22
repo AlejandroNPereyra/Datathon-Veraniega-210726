@@ -1,0 +1,65 @@
+﻿id_destino,destino,pais_destino,tipo_destino,temperatura_media_julio,precio_medio_dia_eur,nivel_masificacion,ambiente,origenes_con_boost,requiere_barco_o_avion
+1,Barcelona,España,ciudad costera,28,115,9,urbano playero,España|Francia|Italia,No
+2,Costa Brava,España,playa,27,105,8,calas y terrazas,España|Francia,No
+3,Mallorca,España,isla,29,125,9,playa clásica,España|Alemania|Reino Unido,Sí
+4,Menorca,España,isla,28,120,7,calas tranquilas,España,Sí
+5,Ibiza,España,isla,30,155,10,fiesta y atardeceres,España|Reino Unido|Italia,Sí
+6,Formentera,España,isla,29,160,8,azul turquesa,España|Italia,Sí
+7,Valencia,España,ciudad costera,30,95,7,paella y playa,España,No
+8,Alicante,España,playa,31,88,7,verano familiar,España|Reino Unido,No
+9,Málaga,España,ciudad costera,31,100,8,tapas y paseo marítimo,España|Reino Unido|Alemania,No
+10,Cádiz,España,playa,29,85,7,playa y carnaval suave,España,No
+11,San Sebastián,España,ciudad costera,24,130,7,pintxos y surf,España|Francia,No
+12, Rías Baixas ,España,playa,24,82,6,marisco y verde,España|Portugal,No
+13,Tenerife,España,isla,27,98,8,volcán y playa,España|Alemania|Reino Unido,Sí
+14,Lanzarote,España,isla,26,100,7,paisaje volcánico,España|Reino Unido|Alemania,Sí
+15,Benidorm,España,resort,31,90,10,resort animado,España|Reino Unido,No
+16,Salou,España,resort,29,88,9,familias y parques,España|Francia,No
+17,Sitges,España,playa,28,110,8,playa y vida nocturna,España,No
+18,Camping Delta del Ebro,España,camping,29,58,6,naturaleza y mosquitos,España|Francia,No
+19,Niza,Francia,ciudad costera,28,135,8,costa azul,Francia|Italia,No
+20,Marsella,Francia,ciudad costera,29,105,7,puerto mediterráneo,Francia,No
+21,Biarritz,Francia,playa,24,120,7,surf elegante,Francia|España,No
+22, Córcega ,Francia,isla,28,125,7,calas salvajes,Francia,Sí
+23,Algarve,Portugal,playa,28,90,8,acantilados,Portugal|España|Reino Unido,No
+24,Lisboa,Portugal,ciudad costera,27,105,8,miradores y tranvía,Portugal|España,No
+25,Madeira,Portugal,isla,25,100,6,senderismo atlántico,Portugal,Sí
+26,Rimini,Italia,resort,30,88,9,sombrillas infinitas,Italia,No
+27,Costa Amalfitana,Italia,playa,30,175,9,postales y curvas,Italia|Estados Unidos,No
+28,Cerdeña,Italia,isla,29,135,8,playas transparentes,Italia,Sí
+29,Sicilia,Italia,isla,31,95,7,historia y granita,Italia,Sí
+30,Venecia,Italia,puerto crucero,29,160,10,canales y cruceros,Italia,Sí
+31,Dubrovnik,Croacia,ciudad costera,30,125,9,murallas y mar,,No
+32,Split,Croacia,ciudad costera,29,105,8,islas cercanas,,No
+33,Santorini,Grecia,isla,30,170,10,atardecer blanco,,Sí
+34,Mykonos,Grecia,isla,30,180,10,fiesta premium,,Sí
+35,Creta,Grecia,isla,31,105,7,playas y mitología,,Sí
+36,Atenas,Grecia,ciudad costera,33,100,8,historia y calor,,No
+37,Bodrum,Turquía,playa,32,95,8,mar turquesa,,No
+38,Marmaris,Turquía,resort,32,88,8,resort mediterráneo,,No
+39,Hammamet,Túnez,resort,34,75,7,todo incluido,,No
+40,Agadir,Marruecos,playa,30,70,6,surf y paseo,Marruecos,No
+41,Tánger,Marruecos,ciudad costera,29,65,6,puerta del Estrecho,Marruecos|España,No
+42,Cancún,México,resort,31,145,8,turquesa y pulsera,México|Estados Unidos,No
+43,Playa del Carmen,México,playa,31,130,8,cenotes y playa,México,No
+44,Cartagena de Indias,Colombia,ciudad costera,32,100,8,murallas y calor,Colombia,No
+45,Santa Marta,Colombia,playa,32,70,6,caribe natural,Colombia,No
+46,Río de Janeiro,Brasil,ciudad costera,29,115,8,playa icónica,Brasil,No
+47,Florianópolis,Brasil,playa,27,85,7,surf y naturaleza,Brasil|Argentina,No
+48,Punta del Este,Uruguay,resort,26,135,7,veraneo elegante,Argentina,No
+49,Miami,Estados Unidos,ciudad costera,31,170,8,playa urbana,Estados Unidos,No
+50,Los Ángeles,Estados Unidos,ciudad costera,26,175,7,playa y coche,Estados Unidos,No
+51,Bali,Indonesia,isla,30,80,8,surf y templos,,Sí
+52,Phuket,Tailandia,isla,31,75,8,playa tropical,,Sí
+53,Da Nang,Vietnam,ciudad costera,32,55,6,playa y comida,,No
+54,Okinawa,Japón,isla,30,110,6,islas japonesas,Japón,Sí
+55,Jeju,Corea del Sur,isla,28,95,7,escapada coreana,Corea del Sur,Sí
+56,Gold Coast,Australia,playa,24,130,7,surf y rascacielos,Australia,No
+57,Sídney,Australia,ciudad costera,22,165,7,ópera y playa,Australia,No
+58,Mikonos low-cost imaginario,Grecia,camping,30,45,6,tienda y ferry,,No
+59,Camping Costa Verde,España,camping,23,52,5,verde y lluvia amable,España,No
+60,Puerto de Barcelona,España,puerto crucero,28,100,8,salida de crucero,España,Sí
+61,Puerto de Valencia,España,puerto crucero,30,92,7,salida mediterránea,España,Sí
+62,Puerto de Málaga,España,puerto crucero,31,90,7,salida sur,España,Sí
+63,Puerto de Génova,Italia,puerto crucero,29,105,7,salida italiana,Italia,Sí
+64,Puerto de Atenas,Grecia,puerto crucero,33,98,8,salida egeo,,Sí

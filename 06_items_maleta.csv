@@ -1,0 +1,163 @@
+﻿id_item,nombre_item,categoria,peso_estimado_kg,utilidad_real_1_10,permitido_en_cabina,paises_cliche_asociados,es_tipico_pais,especial_calor,especial_playa,especial_crucero,es_comida
+1,bañador,ropa,0.2,9,Sí,,No,Sí,Sí,Sí,No
+2,bikini,ropa,0.2,9,Sí,,No,Sí,Sí,Sí,No
+3,toalla de playa,playa,0.7,8,Sí,Portugal,Sí,Sí,Sí,Sí,No
+4,crema solar factor 50,salud,0.3,10,Sí,España|Australia,Sí,Sí,Sí,Sí,No
+5,aftersun XXL,salud,0.5,8,Sí,Reino Unido,Sí,Sí,Sí,Sí,No
+6,gafas de sol estilosas,accesorio,0.1,7,Sí,Francia|Italia,Sí,Sí,Sí,Sí,No
+7,sombrero llamativo,accesorio,0.2,6,Sí,Reino Unido|México,Sí,Sí,Sí,Sí,No
+8,chanclas,calzado,0.35,8,Sí,Brasil,Sí,Sí,Sí,Sí,No
+9,sandalias funcionales,calzado,0.6,7,Sí,Alemania,Sí,Sí,Sí,Sí,No
+10,camisa de lino,ropa,0.25,7,Sí,Italia,Sí,Sí,Sí,Sí,No
+11,vestido fresco,ropa,0.25,7,Sí,,No,Sí,Sí,Sí,No
+12,pantalón corto,ropa,0.25,8,Sí,,No,Sí,Sí,Sí,No
+13,gorra,accesorio,0.15,7,Sí,Estados Unidos|Ecuador,Sí,Sí,Sí,Sí,No
+14,botella reutilizable,sostenibilidad,0.35,8,Sí,Alemania|Suiza,Sí,Sí,Sí,Sí,No
+15,adaptador universal,tecnología,0.15,8,Sí,China,Sí,No,No,Sí,No
+16,power bank,tecnología,0.25,8,Sí,Estados Unidos|Corea del Sur,Sí,No,No,Sí,No
+17,cargador de móvil,tecnología,0.1,10,Sí,,No,No,No,Sí,No
+18,cámara compacta,tecnología,0.45,6,Sí,Japón,Sí,No,No,Sí,No
+19,libro de tapa blanda,ocio,0.35,5,Sí,Francia,Sí,No,No,Sí,No
+20,kindle,tecnología,0.2,6,Sí,,No,No,No,Sí,No
+21,altavoz pequeño,ocio,0.4,5,Sí,Colombia,Sí,No,Sí,Sí,No
+22,baraja de cartas,ocio,0.18,6,Sí,,No,No,Sí,Sí,No
+23,palas de playa,playa,0.5,5,Sí,España,Sí,Sí,Sí,No,No
+24,snorkel,playa,0.4,6,Sí,,No,Sí,Sí,Sí,No
+25,gafas de bucear,playa,0.35,6,Sí,,No,Sí,Sí,Sí,No
+26,neceser,higiene,0.8,9,Sí,,No,No,No,Sí,No
+27,repelente de mosquitos,salud,0.18,7,Sí,Suecia,Sí,Sí,No,No,No
+28,botiquín ordenado,salud,0.45,8,Sí,Ucrania,Sí,No,No,Sí,No
+29,chubasquero optimista,ropa,0.3,4,Sí,Países Bajos|Irlanda,Sí,No,No,Sí,No
+30,sudadera ligera,ropa,0.5,5,Sí,Canadá,Sí,No,No,Sí,No
+31,ropa técnica,ropa,0.6,6,Sí,Noruega,Sí,No,No,Sí,No
+32,fuet,comida,0.35,4,No,España,Sí,No,No,No,Sí
+33,queso bien protegido,comida,0.5,4,No,Francia,Sí,No,No,No,Sí
+34,cafetera moka,comida,0.7,3,Sí,Italia,Sí,No,No,Sí,Sí
+35,pastéis de nata,comida,0.4,5,No,Portugal,Sí,No,No,No,Sí
+36,chocolate para compartir,comida,0.3,5,Sí,Bélgica|Suiza|Ecuador,Sí,No,No,Sí,Sí
+37,té a la menta,comida,0.2,4,Sí,Marruecos,Sí,No,No,Sí,Sí
+38,café colombiano,comida,0.25,5,Sí,Colombia,Sí,No,No,Sí,Sí
+39,arepas envasadas,comida,0.6,4,No,Venezuela,Sí,No,No,No,Sí
+40,maíz tostado,comida,0.2,4,Sí,Perú,Sí,No,No,Sí,Sí
+41,salsa picante,comida,0.25,3,No,México,Sí,No,No,No,Sí
+42,mate,comida,0.45,4,Sí,Argentina,Sí,No,No,Sí,Sí
+43,especias suaves,comida,0.2,3,No,Pakistán,Sí,No,No,No,Sí
+44,dátiles,comida,0.25,4,Sí,Argelia,Sí,No,No,Sí,Sí
+45,tupper misterioso,comida,0.5,3,No,España,Sí,No,No,No,Sí
+46,vino para regalar,comida,1.1,4,No,Chile|Francia|Italia,Sí,No,No,No,Sí
+47,zapatillas cómodas,calzado,0.7,8,Sí,,No,No,No,No,No
+48,zapatos elegantes,calzado,0.9,4,Sí,,No,No,No,No,No
+49,pijama,ropa,0.35,7,Sí,,No,No,No,No,No
+50,ropa interior extra,ropa,0.25,9,Sí,,No,No,No,No,No
+51,calcetines de más,ropa,0.2,6,Sí,,No,No,No,No,No
+52,bolsa para ropa sucia,organización,0.1,8,Sí,,No,No,No,No,No
+53,organizador de cables,organización,0.12,6,Sí,,No,No,No,No,No
+54,candado TSA,organización,0.1,6,Sí,,No,No,No,No,No
+55,riñonera,accesorio,0.18,6,Sí,,No,No,No,No,No
+56,mochila plegable,organización,0.25,7,Sí,,No,No,No,No,No
+57,bolsa estanca,playa,0.2,6,Sí,,No,No,No,No,No
+58,colchoneta hinchable,playa,1.2,3,Sí,,No,No,No,No,No
+59,flotador flamenco,playa,1.0,2,Sí,,No,No,No,No,No
+60,sombrilla compacta,playa,1.5,5,Sí,,No,No,No,No,No
+61,esterilla de playa,playa,0.6,5,Sí,,No,No,No,No,No
+62,tapones para dormir,salud,0.03,7,Sí,,No,No,No,No,No
+63,antifaz,salud,0.05,5,Sí,,No,No,No,No,No
+64,pastillas mareo,salud,0.05,6,Sí,,No,No,No,No,No
+65,gel hidroalcohólico,higiene,0.12,6,Sí,,No,No,No,No,No
+66,champú sólido,higiene,0.1,6,Sí,,No,No,No,No,No
+67,perfume pequeño,higiene,0.18,4,Sí,,No,No,No,No,No
+68,maquinilla afeitar,higiene,0.12,5,Sí,,No,No,No,No,No
+69,cepillo dientes,higiene,0.05,10,Sí,,No,No,No,No,No
+70,pasta dientes,higiene,0.1,9,Sí,,No,No,No,No,No
+71,deodorante,higiene,0.15,9,Sí,,No,No,No,No,No
+72,peine,higiene,0.08,6,Sí,,No,No,No,No,No
+73,pinzas ropa,organización,0.12,4,Sí,,No,No,No,No,No
+74,cuerda tender,organización,0.18,4,Sí,,No,No,No,No,No
+75,bolsa souvenirs,organización,0.08,3,Sí,,No,No,No,No,No
+76,guía turística,ocio,0.35,4,Sí,,No,No,No,No,No
+77,cuaderno de viaje,ocio,0.25,5,Sí,,No,No,No,No,No
+78,bolígrafo,ocio,0.02,5,Sí,,No,No,No,No,No
+79,auriculares,tecnología,0.08,8,Sí,,No,No,No,No,No
+80,tablet,tecnología,0.55,5,Sí,,No,No,No,No,No
+81,portátil,tecnología,1.4,3,Sí,,No,No,No,No,No
+82,drone pequeño,tecnología,0.9,2,Sí,,No,No,No,No,No
+83,trípode mini,tecnología,0.35,4,Sí,,No,No,No,No,No
+84,tarjeta sanitaria,documentación,0.02,10,Sí,,No,No,No,No,No
+85,pasaporte,documentación,0.05,10,Sí,,No,No,No,No,No
+86,DNI,documentación,0.02,10,Sí,,No,No,No,No,No
+87,reservas impresas,documentación,0.05,4,Sí,,No,No,No,No,No
+88,seguro viaje,documentación,0.01,7,Sí,,No,No,No,No,No
+89,efectivo en euros,dinero,0.02,7,Sí,,No,No,No,No,No
+90,tarjeta bancaria extra,dinero,0.02,7,Sí,,No,No,No,No,No
+91,abanico,accesorio,0.08,7,Sí,,No,No,No,No,No
+92,pulsera antimosquitos,salud,0.05,4,Sí,,No,No,No,No,No
+93,crema hidratante,higiene,0.18,6,Sí,,No,No,No,No,No
+94,skincare completo,higiene,0.65,4,Sí,,No,No,No,No,No
+95,pareo,playa,0.2,6,Sí,,No,No,No,No,No
+96,bolsa nevera,playa,0.8,5,Sí,,No,No,No,No,No
+97,hielera pequeña,playa,1.1,3,Sí,,No,No,No,No,No
+98,sandwiches para el camino,comida,0.45,5,Sí,,No,No,No,No,Sí
+99,fruta de temporada,comida,0.5,5,Sí,,No,No,No,No,Sí
+100,patatas fritas,comida,0.2,4,Sí,,No,No,No,No,Sí
+101,galletas para el viaje,comida,0.25,4,Sí,,No,No,No,No,Sí
+102,frutos secos,comida,0.2,5,Sí,,No,No,No,No,Sí
+103,botella de agua,comida,0.5,8,Sí,,No,No,No,No,Sí
+104,bebida isotónica,comida,0.5,4,Sí,,No,No,No,No,Sí
+105,mojito en lata,comida,0.35,2,Sí,,No,No,No,No,Sí
+106,café soluble,comida,0.15,3,Sí,,No,No,No,No,Sí
+107,crocs,calzado,0.5,4,Sí,,No,No,No,No,No
+108,alpargatas,calzado,0.4,5,Sí,,No,No,No,No,No
+109,cortavientos fino,ropa,0.3,5,Sí,,No,No,No,No,No
+110,pañuelo ligero,ropa,0.12,5,Sí,,No,No,No,No,No
+111,chaqueta por si refresca,ropa,0.7,4,Sí,,No,No,No,No,No
+112,camiseta de fútbol,ropa,0.22,4,Sí,,No,No,No,No,No
+113,imán para la nevera,tecnología,0.78,6,Sí,,No,No,No,Sí,No
+114,postal,tecnología,0.41,7,Sí,,No,No,No,Sí,No
+115,mini ventilador,ocio,0.09,3,Sí,,No,No,No,Sí,No
+116,spray agua,ocio,0.38,8,Sí,,No,No,No,Sí,No
+117,bolsa de tela,accesorio,0.72,3,Sí,,No,Sí,No,Sí,No
+118,kit costura,salud,0.76,6,Sí,,No,Sí,No,Sí,No
+119,linterna,playa,0.18,3,Sí,,No,Sí,Sí,Sí,No
+120,navaja multiusos,playa,0.11,3,Sí,,No,Sí,Sí,Sí,No
+121,termo,playa,0.09,7,Sí,,No,Sí,Sí,Sí,No
+122,esterilla yoga,higiene,0.62,4,Sí,,No,No,No,Sí,No
+123,pelota playa,ocio,0.59,3,Sí,,No,No,No,Sí,No
+124,dados,tecnología,0.12,2,Sí,,No,No,No,Sí,No
+125,libreta gastos,ocio,0.45,2,Sí,,No,No,No,Sí,No
+126,mapa offline impreso,accesorio,0.55,2,Sí,,No,Sí,No,Sí,No
+127,pulsera festival,salud,0.25,3,Sí,,No,Sí,No,Sí,No
+128,camiseta souvenir,salud,0.56,5,Sí,,No,Sí,No,Sí,No
+129,set café viaje,accesorio,0.26,7,Sí,,No,Sí,No,Sí,No
+130,cable HDMI,accesorio,0.29,8,Sí,,No,Sí,No,Sí,No
+131,ladrón enchufe,organización,0.64,5,Sí,,No,No,No,Sí,No
+132,funda móvil agua,ocio,0.15,5,Sí,,No,No,No,Sí,No
+133,gorra de repuesto,tecnología,0.45,4,Sí,,No,No,No,Sí,No
+134,calcetines compresión,salud,0.12,8,Sí,,No,Sí,No,Sí,No
+135,crema aloe vera,organización,0.13,7,Sí,,No,No,No,Sí,No
+136,kit manicura,salud,0.63,5,Sí,,No,Sí,No,Sí,No
+137,sales rehidratación,playa,0.63,8,Sí,,No,Sí,Sí,Sí,No
+138,bolsa picnic,ocio,0.66,5,Sí,,No,No,No,Sí,No
+139,mini paraguas,higiene,0.56,3,Sí,,No,No,No,Sí,No
+140,tarjeta SIM viaje,organización,0.65,3,Sí,,No,No,No,Sí,No
+141,lentes contacto,salud,0.52,7,Sí,,No,Sí,No,Sí,No
+142,solución lentillas,ocio,0.65,2,Sí,,No,No,No,Sí,No
+143,mascarilla dormir,playa,0.53,8,Sí,,No,Sí,Sí,Sí,No
+144,bálsamo labial,salud,0.25,8,Sí,,No,Sí,No,Sí,No
+145,spray pelo salino,tecnología,0.62,6,Sí,,No,No,No,Sí,No
+146,pinza pelo,playa,0.21,7,Sí,,No,Sí,Sí,Sí,No
+147,toallitas húmedas,ocio,0.75,3,Sí,,No,No,No,Sí,No
+148,set cubiertos bambú,salud,0.14,4,Sí,,No,Sí,No,Sí,No
+149,taza plegable,organización,0.72,5,Sí,,No,No,No,Sí,No
+150,juego viaje,ocio,0.62,5,Sí,,No,No,No,Sí,No
+151,cacao labial SPF,organización,0.65,3,Sí,,No,No,No,Sí,No
+152,parches rozaduras,ocio,0.22,5,Sí,,No,No,No,Sí,No
+153,cinturón dinero,playa,0.05,3,Sí,,No,Sí,Sí,Sí,No
+154,bolsa compresión,accesorio,0.27,6,Sí,,No,Sí,No,Sí,No
+155,funda pasaporte,salud,0.31,2,Sí,,No,Sí,No,Sí,No
+156,brújula decorativa,ocio,0.42,6,Sí,,No,No,No,Sí,No
+157,calcetines absurdos,ocio,0.25,3,Sí,,No,No,No,Sí,No
+158,agenda verano,tecnología,0.06,2,Sí,,No,No,No,Sí,No
+159,tarro de arena vacío,ocio,0.59,8,Sí,,No,No,No,Sí,No
+160,mini álbum fotos,playa,0.42,8,Sí,,No,Sí,Sí,Sí,No
+161,luz lectura,playa,0.23,7,Sí,,No,Sí,Sí,Sí,No
+162,kit emergencia helado,playa,0.72,6,Sí,,No,Sí,Sí,Sí,No

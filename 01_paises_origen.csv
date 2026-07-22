@@ -1,0 +1,33 @@
+﻿id_pais_origen,pais,region,continente,idioma_principal,fuerza_cliche,producto_tipico_1,producto_tipico_2,peso_muestra_personas,prob_turismo_interno_base,probabilidad_item_cliche
+1,España,Europa del Sur,Europa,Español,media,fuet o embutido,crema solar familiar,24.0,0.55,0.3
+2,Francia,Europa Occidental,Europa,Francés,alta,queso bien protegido,libro de tapa blanda,8.0,0.27,0.48
+3,Italia,Europa del Sur,Europa,Italiano,alta,cafetera moka,camisa de lino,6.5,0.34,0.48
+4,Alemania,Europa Central,Europa,Alemán,media-alta,botella reutilizable,sandalias funcionales,7.0,0.31,0.4
+5,Reino Unido,Europa Occidental,Europa,Inglés,alta,aftersun XXL,sombrero llamativo,6.6,0.2,0.48
+6,Portugal,Europa del Sur,Europa,Portugués,media,pastéis de nata,toalla bonita,3.8,0.38,0.3
+7,Países Bajos,Europa Occidental,Europa,Neerlandés,media,snacks salados,chubasquero optimista,3.0,0.24,0.3
+8,Bélgica,Europa Occidental,Europa,Francés / Neerlandés,media,chocolate para compartir,cerveza sin abrir,2.0,0.22,0.3
+9,Suecia,Europa del Norte,Europa,Sueco,baja-media,repelente,ropa práctica,1.8,0.18,0.2
+10,Noruega,Europa del Norte,Europa,Noruego,baja-media,ropa técnica,termo,1.0,0.18,0.2
+11,Irlanda,Europa Occidental,Europa,Inglés,media,gorra verde,optimismo ante la lluvia,1.2,0.16,0.3
+12,Marruecos,Norte de África,África,Árabe / Amazigh,media,té a la menta,pañuelo ligero,4.2,0.2,0.3
+13,Colombia,América Latina,América,Español,media,café colombiano,altavoz pequeño,4.0,0.12,0.3
+14,Rumanía,Europa del Este,Europa,Rumano,baja-media,dulces caseros,chaqueta por si refresca,3.0,0.26,0.2
+15,Ecuador,América Latina,América,Español,baja-media,chocolate,gorra cómoda,2.2,0.12,0.2
+16,Venezuela,América Latina,América,Español,media,arepas envasadas,música descargada,2.8,0.1,0.3
+17,Perú,América Latina,América,Español,media,maíz tostado,protector solar alto,2.2,0.12,0.3
+18,China,Asia Oriental,Asia,Chino mandarín,baja-media,té,adaptador universal,2.4,0.08,0.2
+19,Pakistán,Asia del Sur,Asia,Urdu,baja-media,especias suaves,ropa ligera,1.4,0.07,0.2
+20,Ucrania,Europa del Este,Europa,Ucraniano,baja-media,galletas para el viaje,botiquín ordenado,1.6,0.17,0.2
+21,Estados Unidos,Norteamérica,América,Inglés,media,gorra universitaria,power bank,3.0,0.06,0.3
+22,Canadá,Norteamérica,América,Inglés / Francés,baja-media,botella térmica,sudadera ligera,1.4,0.07,0.2
+23,México,América Latina,América,Español,media,salsa picante,sombrero plegable,2.6,0.12,0.3
+24,Brasil,América Latina,América,Portugués,media,chanclas legendarias,música descargada,2.4,0.13,0.3
+25,Argentina,América Latina,América,Español,media,mate,camiseta de fútbol,2.4,0.11,0.3
+26,Chile,América Latina,América,Español,baja-media,vino para regalar,cortavientos fino,1.0,0.12,0.2
+27,Japón,Asia Oriental,Asia,Japonés,media,cámara compacta,snacks curiosos,1.8,0.06,0.3
+28,Corea del Sur,Asia Oriental,Asia,Coreano,media,rutina skincare,cargador portátil,1.2,0.06,0.3
+29,Australia,Oceanía,Oceanía,Inglés,media,crema solar factor 50,sombrero surfero,1.1,0.05,0.3
+30,Polonia,Europa del Este,Europa,Polaco,baja-media,snacks dulces,chaqueta fina,1.2,0.22,0.2
+31,Suiza,Europa Central,Europa,Alemán / Francés / Italiano,media,chocolate,botella reutilizable,1.0,0.28,0.3
+32,Argelia,Norte de África,África,Árabe / Francés,baja-media,dátiles,pañuelo ligero,0.9,0.14,0.2
