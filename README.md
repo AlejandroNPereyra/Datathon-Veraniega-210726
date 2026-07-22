@@ -2,6 +2,16 @@
 
 Dataset sintético para una datathon de 3 horas sobre viajes de verano, maletas, turismo, cruceros y actividades.
 
+Misión
+Convertid un verano lleno de viajes, maletas caóticas y actividades inesperadas en una historia basada en datos.
+
+Se realizará en grupos de 3 personas.
+Explorar el modelo.
+Formular al menos 5 preguntas.
+Defender los hallazgos con un Dashboard o varias visualizaciones claves (al menos 5).
+Pueden utilizar PowerBI, Python, SQL o el programa que consideren más adecuado.
+Presentarán 3 grupos al azar.
+
 ## Contenido
 
 | Archivo | Filas |
